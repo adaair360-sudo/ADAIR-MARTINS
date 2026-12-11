@@ -1,4 +1,9 @@
-# Currículo — Adair Martins
+# Projetos de Adair Martins
+
+- **Android:** [preparar o Cursor, criar apps e instalar o Preço Fácil no Samsung](preco_facil_android/README.md).
+- **Currículo:** abra `index.html` no navegador. As instruções a seguir são para esse site.
+
+## Currículo
 
 Página única de currículo em **HTML**, **CSS** e **JavaScript**.
 
@@ -13,10 +18,10 @@ Não precisa instalar plugin extra. O que você precisa é:
 ## Como abrir no Cursor
 
 1. Instale o Cursor e entre na sua conta.
-2. Clone este repositório (ou baixe o ZIP e extraia):
+2. Clone a branch do notebook que contém o currículo e o app Android (ou selecione essa branch no GitHub antes de baixar o ZIP):
 
 ```bash
-git clone https://github.com/adaair360-sudo/ADAIR-MARTINS.git
+git clone --branch cursor/atualizar-projeto-notebook-9d62 https://github.com/adaair360-sudo/ADAIR-MARTINS.git
 ```
 
 3. No Cursor: **Arquivo → Abrir pasta** e escolha a pasta `ADAIR-MARTINS`.
@@ -59,13 +64,15 @@ Conectar o GitHub no Cursor **não** envia os arquivos sozinho. Sem commit + syn
 
 ## Como sincronizar e atualizar no notebook
 
-Se você já baixou o projeto no seu computador/notebook e quer puxar as últimas atualizações feitas no GitHub:
+Se clonou o projeto, selecione no canto inferior esquerdo do Cursor a branch `cursor/atualizar-projeto-notebook-9d62` (ou a branch da alteração que quer testar). Para atualizar essa mesma branch no notebook:
 
 ```bash
-git pull origin main
+git pull --ff-only
 ```
 
 Ou no Cursor: abra o painel **Source Control** (Ctrl+Shift+G) e clique no ícone **... (Mais Ações) → Pull (Puxar)**.
+
+Se baixou um ZIP, não há histórico Git: para receber atualizações pelo Cursor, use **Git: Clone** e abra a pasta clonada.
 
 ## Como gerar PDF
 

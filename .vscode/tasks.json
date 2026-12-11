@@ -1,0 +1,31 @@
+{
+  "version": "2.0.0",
+  "options": {
+    "cwd": "${workspaceFolder}/preco_facil_android"
+  },
+  "tasks": [
+    {
+      "label": "Android: verificar ferramentas",
+      "type": "shell",
+      "command": "flutter",
+      "args": ["doctor", "-v"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Android: gerar APK de teste",
+      "type": "shell",
+      "command": "flutter",
+      "args": ["build", "apk", "--debug"],
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Android: instalar no Samsung por USB",
+      "type": "shell",
+      "dependsOn": "Android: gerar APK de teste",
+      "command": "adb",
+      "args": ["-d", "install", "-r", "build/app/outputs/flutter-apk/app-debug.apk"],
+      "problemMatcher": []
+    }
+  ]
+}
