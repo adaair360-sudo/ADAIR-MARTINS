@@ -1,4 +1,9 @@
-# Currículo — Adair Martins
+# Projetos de Adair Martins
+
+- **Android:** [preparar o Cursor, criar apps e instalar o Preço Fácil no Samsung](preco_facil_android/README.md).
+- **Currículo:** abra `index.html` no navegador. As instruções a seguir são para esse site.
+
+## Currículo
 
 Página única de currículo em **HTML**, **CSS** e **JavaScript**.
 
@@ -59,13 +64,15 @@ Conectar o GitHub no Cursor **não** envia os arquivos sozinho. Sem commit + syn
 
 ## Como sincronizar e atualizar no notebook
 
-Se você já baixou o projeto no seu computador/notebook e quer puxar as últimas atualizações feitas no GitHub:
+Se clonou o projeto, selecione no Cursor a branch que contém os arquivos desejados. Para atualizar essa mesma branch no notebook:
 
 ```bash
-git pull origin main
+git pull --ff-only
 ```
 
 Ou no Cursor: abra o painel **Source Control** (Ctrl+Shift+G) e clique no ícone **... (Mais Ações) → Pull (Puxar)**.
+
+Se baixou um ZIP, não há histórico Git: para receber atualizações pelo Cursor, use **Git: Clone** e abra a pasta clonada.
 
 ## Como gerar PDF
 
