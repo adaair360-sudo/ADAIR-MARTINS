@@ -51,6 +51,13 @@ android {
     }
 }
 
+androidComponents {
+    onVariants(selector().withBuildType("debug")) {
+        // Comprime as bibliotecas do APK universal para facilitar a transferência ao celular.
+        it.packaging.jniLibs.useLegacyPackaging.set(true)
+    }
+}
+
 tasks.matching { it.name == "validateSigningRelease" }.configureEach {
     doFirst {
         check(signingFile.isFile) {
