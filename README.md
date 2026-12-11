@@ -18,10 +18,10 @@ Não precisa instalar plugin extra. O que você precisa é:
 ## Como abrir no Cursor
 
 1. Instale o Cursor e entre na sua conta.
-2. Clone este repositório (ou baixe o ZIP e extraia):
+2. Clone a branch do notebook que contém o currículo e o app Android (ou selecione essa branch no GitHub antes de baixar o ZIP):
 
 ```bash
-git clone https://github.com/adaair360-sudo/ADAIR-MARTINS.git
+git clone --branch cursor/atualizar-projeto-notebook-9d62 https://github.com/adaair360-sudo/ADAIR-MARTINS.git
 ```
 
 3. No Cursor: **Arquivo → Abrir pasta** e escolha a pasta `ADAIR-MARTINS`.
@@ -64,7 +64,7 @@ Conectar o GitHub no Cursor **não** envia os arquivos sozinho. Sem commit + syn
 
 ## Como sincronizar e atualizar no notebook
 
-Se clonou o projeto, selecione no Cursor a branch que contém os arquivos desejados. Para atualizar essa mesma branch no notebook:
+Se clonou o projeto, selecione no canto inferior esquerdo do Cursor a branch `cursor/atualizar-projeto-notebook-9d62` (ou a branch da alteração que quer testar). Para atualizar essa mesma branch no notebook:
 
 ```bash
 git pull --ff-only
